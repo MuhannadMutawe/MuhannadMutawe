@@ -8,7 +8,3 @@
 # 💫 About Me:
 
 I’m a Computer Engineering student and Flutter Developer passionate about creating cross-platform mobile apps with clean design and smooth user experiences. Currently, I’m focusing on advanced Flutter and backend development while continuously learning new technologies. I enjoy solving problems, building impactful projects, and turning ideas into real-world solutions.
-
----
-
-<img width="1348" height="623" alt="Screenshot 2025-11-26 085557" src="https://github.com/user-attachments/assets/70f402e0-1ac1-421b-bcf6-e0d33364e4f4" />
